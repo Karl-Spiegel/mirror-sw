@@ -1,9 +1,0 @@
-enabled: true
-id: "cta"
-
-content:
-  title: "Get in touch with us today"
-  # image: "images/services-web-development.png"
-  # button:
-    # label: "Let's talk"
-    # url: "#"
