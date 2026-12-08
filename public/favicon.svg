@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <title>Mirror Software</title>
+  <!-- The brand mark of the header, on the page background. The hex values copy the tokens. -->
+  <rect width="32" height="32" rx="6" fill="#0c0d10"/>
+  <g transform="translate(6 6)">
+    <line x1="10" y1="0" x2="10" y2="20" stroke="#4a4d57" stroke-width="1"/>
+    <path d="M8.5 2 L8.5 18 L1.5 10 Z" fill="#5fe98a"/>
+    <path d="M11.5 2.8 L11.5 17.2 L18 10 Z" fill="none" stroke="#5fe98a" stroke-width="1.5"/>
+  </g>
+</svg>
